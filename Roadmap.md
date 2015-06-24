@@ -2,6 +2,12 @@ The Natural Grounding Player is a revolution of the entertainment industry. It a
 
 Yet, this is only the beginning. There is a lot more that needs to be done. If you would like to contribute to this project, here is what needs to be done.
 
+## Improvements to the download manager
+
+The download manager has to support downloading from other sources, such as Video, Facebook, or self-hosted. If the download fails, perhaps we could suggest the user to try downloading it with http://www.clipconverter.cc/
+
+Also, there needs to be support for download audios and images, including extracting audios from YouTube.
+
 ## Porting to Linux and MacOS
 
 The software is written in C# which can run on Linux and MacOS with the MONO Framework. The database, SQLite, also work on Linux and MacOS. The only thing that would need to be rewritten is the graphical interface as WPF doesn't run on MONO. Also, there is business logic code that is currently within the UI layer. While programming a new interface, all non-UI logic code would need to be moved out of the UI layer, and there should be a clean separation between the business logic and the UI. The media player also needs to be replaced with something else. All video enhancement features such as SVP, madVR and the Media Encoder cannot be ported.
