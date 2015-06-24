@@ -8,6 +8,10 @@ The download manager has to support downloading from other sources, such as Vide
 
 Also, there needs to be support for download audios and images, including extracting audios from YouTube.
 
+## Adding SuperRes to the Media Encoder
+
+madVR implemented SuperRes which does a GREAT job at enhancing the quality of videos. If this could be added to the Media Encoder, I believe it would give a considerably better output. However, SuperRes isn't currently supported in AviSynth. It is a shader, and <a href="http://forum.doom9.org/showthread.php?p=1725774#post1725774">there is an old AviShader code that allows running shaders with AviSynth</a>. If someone updates that code, perhaps it would be possible to run SuperRes. <a href="http://forum.doom9.org/showthread.php?t=172138">This thread discusses SuperRes and AviSynth.</a>
+
 ## Porting to Linux and MacOS
 
 The software is written in C# which can run on Linux and MacOS with the MONO Framework. The database, SQLite, also work on Linux and MacOS. The only thing that would need to be rewritten is the graphical interface as WPF doesn't run on MONO. Also, there is business logic code that is currently within the UI layer. While programming a new interface, all non-UI logic code would need to be moved out of the UI layer, and there should be a clean separation between the business logic and the UI. The media player also needs to be replaced with something else. All video enhancement features such as SVP, madVR and the Media Encoder cannot be ported.
