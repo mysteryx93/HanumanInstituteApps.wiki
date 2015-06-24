@@ -1,4 +1,4 @@
-The Natural Grounding Player is a revolution of the entertainment industry. It allows us to use media for empowerment and transformation instead of for diversion. It has the potential to create a whole new ecosystem. The amount of Natural Grounding resources is booming since the past few years, especially from Korean and Japan.
+The Natural Grounding Player is a revolution of the entertainment industry. It allows us to use media for empowerment and transformation instead of for diversion. It has the potential to create a whole new ecosystem. The amount of Natural Grounding resources is booming since the past few years, especially from Korea and Japan.
 
 Yet, this is only the beginning. There is a lot more that needs to be done. If you would like to contribute to this project, here is what needs to be done.
 
@@ -14,3 +14,5 @@ http://resources.xamarin.com/open-source-contributor.html
 ## Central Website and Database Synchronization
 
 This really will be the biggest piece. A central server must be added to host the database of resources so that anyone can contribute and add resources, as well as download all newest available resources. There are lots of features that could go in here. This is what will allow users to have their own databases and to share their resources with each other to build a collaborative environment. For energy readings, so far, I'm the only one who can do it, but users can suggest their own modifications that must be reviewed.
+
+Another UI for the player should be built online, which would work on Chromebooks and any web browsers. However, this would have more limited features as they won't be able to add their own purchased VCDs and DVDs to their playlists.
