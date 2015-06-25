@@ -1,4 +1,4 @@
-# How to Convert SD Videos to 60fps HD
+# How to Convert Videos to 60fps
 
 1. Open the Natural Grounding
 
