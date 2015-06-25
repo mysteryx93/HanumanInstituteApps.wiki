@@ -14,7 +14,7 @@ Here's how to rip DVDs and optimize their quality.
 
 5. Make sure your ripped videos are within your Natural Grounding folder.
 
-6. [Follow these instructions to convert your videos from 288p to 60fps 720p and greatly enhance their quality.](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/Convert-Videos-to-60fps)
+6. [Follow these instructions to convert your videos from 480p to 720p, or from 560p to 1080p, and enhance their quality.](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/Convert-Videos-to-60fps)
 
 7. (Optional) To add those videos to your Natural Ground Player playlist, go in Playlist | Edit Playlist, double-click on each file and enter the track artist and title. If the video was already in the database, right-click on the file and click "Select Existing Entry". Afterwards, go in Playlist | Move Files to rename all files into something more meaningful.
 
