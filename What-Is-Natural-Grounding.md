@@ -1,1 +1,1 @@
-# So... What Is Natural Grounding, Anyway?
+# So... What Is Natural Grounding?
