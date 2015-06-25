@@ -14,4 +14,6 @@ Here's how to rip VCDs and optimize their quality.
 
 5. [Follow these instructions to convert your videos from 288p to 60fps 720p and greatly enhance their quality.](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/Convert-Videos-to-60fps)
 
+6. (Optional) To add those videos to your Natural Ground Player playlist, go in Playlist | Edit Playlist, double-click on each file and enter the track artist and title. If the video was already in the database, right-click on the file and click "Select Existing Entry". Afterwards, go in Playlist | Move Files to rename all files into something more meaningful.
+
 That's it!
