@@ -1,6 +1,6 @@
 # How to Convert Videos to 60fps
 
-1. Open the Natural Grounding
+1. Open the [Natural Grounding Player](https://github.com/mysteryx93/NaturalGroundingPlayer)
 
 2. Go in Tools | Media Encoder
 
