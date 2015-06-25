@@ -2,6 +2,8 @@
 
 ### [So... What is Natural Grounding?](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/What-Is-Natural-Grounding)
 
+### [Should I Install a Codec Pack?](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/Should-I-Install-a-Codec-Pack)
+
 # Want to Contribute?
 
 ### [Development Roadmap](https://github.com/mysteryx93/NaturalGroundingPlayer/wiki/Development-Roadmap)
