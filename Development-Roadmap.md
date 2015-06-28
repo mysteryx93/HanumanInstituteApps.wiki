@@ -12,7 +12,9 @@ The download manager has to support downloading from other sources, such as Vide
 
 Also, there needs to be support for download audios and images, including extracting audios from YouTube.
 
-(I will do it at some point)
+I made several modifications to YouTubeExtractor to download the right streams from YouTube. Most of the code in DownloadBusiness should be moved into a separate DLL that would encapsulate all download functionality in a generic way. This generic DLL should support downloading not only from YouTube but also from other sources. There could be configurable options as to which video/audio versions to download: Best combination (which can mean VP9 video + AAC audio in MKV container), Standard Formats (H264+AAC or VP9+Vorbis/Opus) or MP4 Only. If built in a generic way, this could be a separate project on GitHub that would serve others. It may be better to keep this separate from YouTubeExtractor as that project manages the core of YouTube decoding while the other project around it manages the results.
+
+(I will do it at some point if nobody else does it)
 
 ### Layered Audios / Videos
 
