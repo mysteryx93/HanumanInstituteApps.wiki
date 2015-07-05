@@ -20,4 +20,4 @@ The magic behind Natural Grounding partly has to do with inter-connected energie
 
 I'm currently writing two books to properly explain Natural Grounding which will be published on Amazon. The first book, The Alchemy of Success, will cover all of the fundamentals (and it is growing in size). The second book, The Natural Grounding Bible, will then apply those fundamentals to understand Natural Grounding from a whole new perspective.
 
-Meanwhile, you can read the [2011 Natural Grounding Guide](http://shamanicattraction.com/files/ngguide2011.pdf) or visit the [Natural Grounding website](http://www.naturalgrounding.net/).
+Meanwhile, you can read the [2011 Natural Grounding Guide](http://shamanicattraction.com/files/ngguide2011.pdf) or get access to [various resources here](http://sexenergysuccess.com/natural-grounding-resources-official/).
