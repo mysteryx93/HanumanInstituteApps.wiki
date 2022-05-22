@@ -26,6 +26,10 @@ On other distros, download and run the AppImage.
 
 For a better Linux experience, you can first install [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) which will automatically move the AppImage on first run and create a start menu shortcut.
 
+### MacOS Installation
+
+Coming soon...
+
 ### Author
 
 [From Etienne Charland aka Hanuman, by a lightworker in his free time.](https://www.spiritualselftransformation.com/)
