@@ -1,0 +1,29 @@
+## 432hz Player: Plays music in 432hz
+
+### Description
+
+Most music is recorded in 440hz. Many people claim that 432hz resonates more with the heart whereas 440hz resonates more with the brain, and that 432hz music feels better. Try it yourself. Play a music in 440hz and in 432hz, and see which one you prefer. Most people choose the 432hz version, and it's hard to go back to 440hz.
+
+This application uses a very high-quality pitch-shifting algorithm with low CPU usage.
+
+![](https://github.com/mysteryx93/NaturalGroundingPlayer/blob/master/Setup/Screenshots/Screenshot_Player432hz.png?raw=true)
+
+[Download here](https://sourceforge.net/projects/player432hz/files/)
+
+### Supported OS
+
+Windows (Win7 SP1 or later), Linux (all distros), MacOS.
+
+### Windows Installation
+
+Download and extract the ZIP file to a folder (such as C:\Program Files\Player432hz) and run "Player432hz.exe".
+
+### Linux Installation
+
+Download and run the AppImage.
+
+For a better Linux experience, you can first install [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) which will automatically move the AppImage on first run and create a start menu shortcut.
+
+### Author
+
+[From Etienne Charland aka Hanuman, by a lightworker in his free time.](https://www.spiritualselftransformation.com/)
