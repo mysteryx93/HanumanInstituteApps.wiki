@@ -6,6 +6,12 @@ Most music is recorded in 440hz. Many people claim that 432hz resonates more wit
 
 This application re-encodes your audio files while shifting the pitch to 432hz. It uses a very high-quality pitch-shifting algorithm.
 
+It solves 2 problems with one stone:
+
+- 432hz Player allows playing music on the desktop, and this will allow playing them on other devices
+- Certain devices like cars have limited support for file formats, and some music needs to be re-encoded into a standard format to work
+
+
 ![](https://github.com/mysteryx93/NaturalGroundingPlayer/blob/master/Setup/Screenshots/Screenshot_Converter432hz.png?raw=true)
 
 [Download here](https://sourceforge.net/projects/converter432hz/files/)
