@@ -28,7 +28,15 @@ For a better Linux experience, you can first install [AppImageLauncher](https://
 
 ### MacOS Installation
 
-Coming soon...
+Supports: MacOS 10.15 "Catalina" or newer.
+
+Prerequisite: Install .NET Framework 6 via cask
+
+Download and extract the ZIP file to a folder and run "Player432hz".
+
+**M1 devices will not allow you to run unsigned apps.** As a work-around, start the application by running the following command:
+
+    dotnet path_to_my_app/Player432hz
 
 ### Author
 
