@@ -34,7 +34,15 @@ For a better Linux experience, you can first install [AppImageLauncher](https://
 
 ### MacOS Installation
 
-Coming soon...
+Supports: MacOS 10.15 "Catalina" or newer.
+
+Download and extract the ZIP file to a folder such as `/Applications/Converter432hz.app`
+
+To remove code-signing security warnings, run this command in the terminal
+
+    /Applications % xattr -d com.apple.quarantine Converter432hz.app
+
+Click on the folder to run it.
 
 ### Author
 
