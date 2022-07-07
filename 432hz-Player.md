@@ -30,13 +30,13 @@ For a better Linux experience, you can first install [AppImageLauncher](https://
 
 Supports: MacOS 10.15 "Catalina" or newer.
 
-Prerequisite: Install .NET Framework 6 via cask
+Download and extract the ZIP file to a folder such as `/Applications/Player432hz.app`
 
-Download and extract the ZIP file to a folder and run "Player432hz".
+To remove code-signing security warnings, run this command in the terminal
 
-**M1 devices will not allow you to run unsigned apps.** As a work-around, start the application by running the following command:
+    /Applications % xattr -d com.apple.quarantine Player432hz.app
 
-    dotnet path_to_my_app/Player432hz
+Click on the folder to run it.
 
 ### Author
 
