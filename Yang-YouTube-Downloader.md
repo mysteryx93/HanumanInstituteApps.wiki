@@ -16,6 +16,8 @@ Yang YouTube Downloader also allows to re-encode audios with all the same featur
 
 Windows (Win7 SP1 or later), Linux (all distros), MacOS.
 
+[**Requires FFMPEG**](https://ffmpeg.org/download.html)
+
 ### Windows Installation
 
 Download and extract the ZIP file to a folder (such as C:\Program Files\YangDownloader) and run "YangDownloader.exe".
