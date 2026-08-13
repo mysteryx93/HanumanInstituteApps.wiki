@@ -34,7 +34,7 @@ For a better Linux experience, you can first install [AppImageLauncher](https://
 
 ### MacOS Installation
 
-Download and extract the ZIP file into `/Applications/`
+Download and extract the ZIP file into `/Applications`
 
 To remove code-signing security warnings, run this command in the terminal
 
