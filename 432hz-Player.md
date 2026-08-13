@@ -12,7 +12,7 @@ This application uses a very high-quality pitch-shifting algorithm with low CPU 
 
 ### Supported OS
 
-Windows (Win7 SP1 or later), Linux (all distros), MacOS.
+Windows (Win10 or later), Linux (all distros), MacOS (12.0 or later).
 
 ### Windows Installation
 
@@ -28,13 +28,11 @@ For a better Linux experience, you can first install [AppImageLauncher](https://
 
 ### MacOS Installation
 
-Supports: MacOS 10.15 "Catalina" or newer.
-
-Download and extract the ZIP file to a folder such as `/Applications/Player432hz.app`
+Download and extract the ZIP file into `/Applications`
 
 To remove code-signing security warnings, run this command in the terminal
 
-    /Applications % xattr -d com.apple.quarantine Player432hz.app
+    /Applications % xattr -d com.apple.quarantine Player432Hz.app
 
 Click on the folder to run it.
 
