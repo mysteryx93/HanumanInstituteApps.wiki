@@ -1,0 +1,1 @@
+the way it works is massive. only downside is its encoding to JOINT STEREO. :@ 
